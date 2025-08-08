@@ -1,0 +1,38 @@
+/* Light header band like the screenshot */
+.nav-wrap { background: #215080; }
+
+/* Rounded “pill” container */
+.nav-pill {
+  background: #d4e3f5;;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 9999px;
+  padding: 6px 10px;
+}
+
+/* Make dropdown toggles look like links */
+.navbar .dropdown-toggle { font-weight: 500; }
+
+
+/* Make all navbar links turn blue on hover */
+.navbar .nav-link:hover,.navbar .btn:hover,
+.navbar .dropdown-item:hover {
+  color: #0d6efd !important; /* Bootstrap's primary blue */
+}
+
+
+/* Set background color for buttons in the navbar */
+.navbar .btn {
+    background-color:white;
+    border: 1px  solid #093664;
+
+    color: black!important; 
+    border: 0;
+  }
+  
+
+/* Mobile tweaks */
+@media (max-width: 991.98px) {
+  .nav-pill { border-radius: 18px; }
+  .navbar-collapse { padding-top: 8px; }
+  .navbar .btn { width: 100%; }
+}
