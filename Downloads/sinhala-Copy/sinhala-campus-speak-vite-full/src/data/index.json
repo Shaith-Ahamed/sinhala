@@ -1,0 +1,18 @@
+[
+  {
+    "code": "hostel",
+    "name": "Hostel & Friends"
+  },
+  {
+    "code": "lecture",
+    "name": "Lecture & Lab"
+  },
+  {
+    "code": "canteen",
+    "name": "Canteen & Restaurants"
+  },
+  {
+    "code": "admin",
+    "name": "Admin, Library & Bus"
+  }
+]
