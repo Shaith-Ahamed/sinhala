@@ -1,0 +1,164 @@
+{
+  "formality_guide": {
+    "informal": {
+      "description": "Used with close friends, roommates, and peers of same age",
+      "characteristics": [
+        "Use 'මචං' (machan) for addressing friends",
+        "Drop formal endings like 'වා' (wa)",
+        "Use contracted forms like 'කාලද?' instead of 'කාලා ද?'"
+      ],
+      "examples": [
+        "කෑම කාලද? (Did you eat?) - with friends",
+        "උබට නින්ද ආවද? (Did you sleep?) - casual"
+      ],
+      "tamil_equivalent": "நண்பர்களுடன் பேசும் முறை"
+    },
+    "neutral": {
+      "description": "Used in academic settings, with acquaintances, general conversations",
+      "characteristics": [
+        "Standard verb endings",
+        "Polite but not overly formal",
+        "Safe choice when unsure of relationship level"
+      ],
+      "examples": [
+        "ලෙක්චර් එක පටන් ගන්නවා (The lecture is starting)",
+        "ලයිබ්‍රරි කැඩි පැය මකද? (What's the library closing time?)"
+      ],
+      "tamil_equivalent": "சாதாரண மரியாதையான பேச்சு"
+    },
+    "polite": {
+      "description": "Used with elders, teachers, service staff, formal situations",
+      "characteristics": [
+        "Add 'කරන්න' (karanna) for requests",
+        "Use 'දෙන්න' (denna) instead of 'දෙන්'",
+        "Include respectful particles"
+      ],
+      "examples": [
+        "මට උදව් දෙන්න (Please help me)",
+        "බිල් එක දෙන්න (The bill, please)"
+      ],
+      "tamil_equivalent": "மரியாதையான பேச்சு முறை"
+    },
+    "formal": {
+      "description": "Official settings, interviews, administrative work",
+      "characteristics": [
+        "Full verb forms",
+        "Respectful titles",
+        "Complete sentence structures"
+      ],
+      "examples": [
+        "රෙජිස්ට්‍රේෂන් ඔෆිස් එක කොහෙද? (Where is the registration office?)"
+      ],
+      "tamil_equivalent": "முறையான அதிகாரிக பேச்சு"
+    }
+  },
+  "gestures_and_nonverbal": {
+    "common_gestures": [
+      {
+        "gesture": "Head nod variations",
+        "description": "Slight sideways nod means 'yes' or 'okay'",
+        "cultural_note": "Different from Western head nodding",
+        "tamil_equivalent": "தலை அசைப்பு - ஒப்புதலுக்கு"
+      },
+      {
+        "gesture": "Hand to chest",
+        "description": "Touching chest while saying 'මට' (mata - to me) for emphasis",
+        "cultural_note": "Shows sincerity or personal involvement",
+        "tamil_equivalent": "நெஞ்சில் கை வைத்து பேசுதல்"
+      },
+      {
+        "gesture": "Palm together greeting",
+        "description": "Ayubowan greeting with palms together",
+        "cultural_note": "Formal greeting, especially with elders",
+        "tamil_equivalent": "வணக்கம் போன்ற கைகூப்பு"
+      },
+      {
+        "gesture": "Pointing with lips",
+        "description": "Subtle lip pointing to indicate direction",
+        "cultural_note": "Considered more polite than finger pointing",
+        "tamil_equivalent": "உதட்டால் திசை காட்டுதல்"
+      }
+    ],
+    "eye_contact": {
+      "with_peers": "Direct eye contact is normal and shows engagement",
+      "with_elders": "Brief eye contact, then look down to show respect",
+      "cultural_note": "Tamil students may find this similar to Tamil culture"
+    },
+    "personal_space": {
+      "friends": "Close proximity is normal, touching shoulders/arms while talking",
+      "formal": "Maintain arm's length distance",
+      "cultural_note": "Similar to Tamil cultural norms"
+    }
+  },
+  "regional_variations": {
+    "colombo_sinhala": {
+      "description": "Urban Colombo accent - what you'll hear most in universities",
+      "characteristics": [
+        "Clearer pronunciation",
+        "More English loanwords",
+        "Faster speech pace"
+      ],
+      "examples": [
+        "කොත්තු (kottu) - clearly pronounced",
+        "ටිකට් (ticket) - English loanword common"
+      ]
+    },
+    "upcountry_sinhala": {
+      "description": "Hill country accent (Kandy, Nuwara Eliya)",
+      "characteristics": [
+        "Slower, more deliberate speech",
+        "Distinctive 'r' rolling",
+        "Some vocabulary differences"
+      ],
+      "examples": [
+        "කොත්තූ (kottuu) - with extended 'u' sound"
+      ]
+    },
+    "southern_sinhala": {
+      "description": "Southern coastal accent (Galle, Matara)",
+      "characteristics": [
+        "Softer consonants",
+        "Different intonation patterns",
+        "Some unique expressions"
+      ]
+    },
+    "learning_tip": "Focus on Colombo/Western Province accent as it's most common in universities and urban areas"
+  },
+  "cultural_dos_and_donts": {
+    "dos": [
+      "Always greet people when entering a room",
+      "Use both hands when giving/receiving items from elders",
+      "Remove shoes when entering homes",
+      "Stand up when teachers/elders enter",
+      "Say 'ගිහින් එන්නම්' (gihin ennam) when leaving temporarily"
+    ],
+    "donts": [
+      "Don't point with index finger - use whole hand",
+      "Don't touch someone's head",
+      "Don't show sole of foot to others",
+      "Don't eat with left hand",
+      "Don't refuse food/drinks offered by hosts"
+    ],
+    "tamil_students_note": "Many of these customs are similar to Tamil culture, making adaptation easier"
+  },
+  "university_specific": {
+    "hostel_culture": [
+      "Seniors are called 'අයියා' (aiyya) or 'අක්කා' (akka)",
+      "Ragging is illegal - report if it happens",
+      "Room sharing is common - learn negotiation phrases",
+      "Night study sessions are normal"
+    ],
+    "canteen_culture": [
+      "Peak hours: 12-1 PM and 6-7 PM",
+      "Share tables with others - it's normal",
+      "Pay at counter, not to server",
+      "Tipping is not expected but appreciated"
+    ],
+    "lecture_culture": [
+      "Arrive 5-10 minutes early",
+      "Sit in front rows to show engagement",
+      "Ask questions during designated times",
+      "Take notes - shows respect to lecturer"
+    ]
+  }
+} 
